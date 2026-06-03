@@ -25,21 +25,21 @@
         to="/dashboard"
         class="block px-4 py-3 rounded-xl hover:bg-blue-800 transition"
       >
-        📊 Dashboard
+         Dashboard
       </RouterLink>
 
       <RouterLink
         to="/scholarships"
         class="block px-4 py-3 rounded-xl hover:bg-blue-800 transition"
       >
-        🎓 Scholarships
+         Scholarships
       </RouterLink>
 
       <RouterLink
         to="/applications"
         class="block px-4 py-3 rounded-xl bg-blue-800"
       >
-        📁 My Applications
+         My Applications
       </RouterLink>
 
     </nav>
